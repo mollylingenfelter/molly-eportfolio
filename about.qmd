@@ -1,0 +1,16 @@
+---
+title: "About Me"
+image: Headshot.JPG
+about: 
+  template: marquee
+  links: 
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com/in/molly-lingenfelter-63a577271
+    - icon: inboxes
+      text: Contact Me
+      href: mailto:ml102@uark.edu
+---
+
+I am a sophomore Industrial Engineering (IE) and Operations Analytics major at the University of Arkansas in Fayetteville, AR, set to graduate in May 2028. My extracurricular involvement includes being a member of the Institute of Industrial and System Engineers (IISE) and Alpha Chi Omega. 
+---
